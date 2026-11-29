@@ -26,10 +26,8 @@
   <link rel="icon" href="/assets/images/2026/05/cropped-ايقونة-32x32.png" sizes="32x32">
   <link rel="icon" href="/assets/images/2026/05/cropped-ايقونة-192x192.png" sizes="192x192">
   <link rel="apple-touch-icon" href="/assets/images/2026/05/cropped-ايقونة-180x180.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261129">
+  <link rel="preload" href="/assets/fonts/el-messiri-arabic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css?v=202611292">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -218,7 +216,8 @@
           </div>
         </div>
         <div class="absolute inset-0 opacity-0 transition-opacity duration-1000" data-slide aria-hidden="true">
-          <img src="/assets/images/2025/03/نقل-عفش-بالرياض-1.png" alt="أفضل شركة نقل عفش بالرياض" width="1080" height="720" loading="lazy" class="absolute inset-0 -z-10 size-full object-cover">
+          <img data-src="/assets/images/2025/03/نقل-عفش-بالرياض-1.png" alt="أفضل شركة نقل عفش بالرياض" width="1080" height="1080" decoding="async" class="absolute inset-0 -z-10 size-full object-cover">
+          <noscript><img src="/assets/images/2025/03/نقل-عفش-بالرياض-1.png" alt="أفضل شركة نقل عفش بالرياض" width="1080" height="1080" class="absolute inset-0 -z-10 size-full object-cover"></noscript>
           <div class="container-x flex h-full flex-col items-start justify-center gap-4 pt-10">
             <p class="rounded-full bg-ink/90 px-8 py-4 text-3xl font-bold text-brand md:text-5xl">خدمة احترافية</p>
             <p class="rounded-full bg-white px-6 py-3 text-lg text-ink md:text-xl">نقل، فك، تركيب وضمان</p>
@@ -241,22 +240,22 @@
           <div class="mt-12 grid gap-10 sm:grid-cols-2">
             <div>
               <p class="text-5xl font-bold text-brand/25">٠١</p>
-              <h3 class="mt-1 flex items-center gap-2 text-xl font-bold text-ink"><span class="text-brand">➤</span>فك وتركيب الأثاث</h3>
+              <h2 class="mt-1 flex items-center gap-2 text-xl font-bold text-ink"><span class="text-brand">➤</span>فك وتركيب الأثاث</h2>
               <p class="mt-3 leading-8 text-muted">لدينا فنيون متخصصون في فك وتركيب جميع أنواع غرف النوم، المطابخ (الجاهزة والتفصيل)، والستائر والمكاتب بأدوات حديثة تضمن سلامة الخشب.</p>
             </div>
             <div>
               <p class="text-5xl font-bold text-brand/25">٠٢</p>
-              <h3 class="mt-1 flex items-center gap-2 text-xl font-bold text-ink"><span class="text-brand">➤</span>التغليف الاحترافي</h3>
+              <h2 class="mt-1 flex items-center gap-2 text-xl font-bold text-ink"><span class="text-brand">➤</span>التغليف الاحترافي</h2>
               <p class="mt-3 leading-8 text-muted">نستخدم أفضل خامات التغليف من البلاستيك الفقاعي والكراتين المقواة لحماية الأجهزة الكهربائية والقطع الزجاجية من أي خدش أو كسر أثناء النقل.</p>
             </div>
             <div>
               <p class="text-5xl font-bold text-brand/25">٠٣</p>
-              <h3 class="mt-1 flex items-center gap-2 text-xl font-bold text-ink"><span class="text-brand">➤</span>نقل العفش بالضمان</h3>
+              <h2 class="mt-1 flex items-center gap-2 text-xl font-bold text-ink"><span class="text-brand">➤</span>نقل العفش بالضمان</h2>
               <p class="mt-3 leading-8 text-muted">نقدم خدمة نقل آمنة بسيارات (دينات) مجهزة ومغطاة لحماية العفش من الأتربة والشمس، مع تقديم ضمان كامل للعميل على كل قطعة يتم نقلها.</p>
             </div>
             <div>
               <p class="text-5xl font-bold text-brand/25">٠٤</p>
-              <h3 class="mt-1 flex items-center gap-2 text-xl font-bold text-ink"><span class="text-brand">➤</span>النقل داخل وخارج الرياض</h3>
+              <h2 class="mt-1 flex items-center gap-2 text-xl font-bold text-ink"><span class="text-brand">➤</span>النقل داخل وخارج الرياض</h2>
               <p class="mt-3 leading-8 text-muted">سواء كنت تنتقل داخل أحياء الرياض أو إلى أي مدينة أخرى بالمملكة، نوفر لك أسرع الرحلات بأسعار تنافسية وخصومات تصل إلى 50%.</p>
             </div>
           </div>
@@ -554,6 +553,6 @@
     </div>
   </footer>
   <button type="button" class="fixed bottom-6 left-6 z-30 grid size-12 translate-y-20 place-items-center rounded-full bg-brand text-ink shadow-lg transition" data-back-to-top aria-label="العودة إلى الأعلى"><svg class="size-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5 12 3m0 0 7.5 7.5M12 3v18" /></svg></button>
-  <script src="/assets/js/main.js?v=20261129" defer></script>
+  <script src="/assets/js/main.js?v=202611292" defer></script>
 </body>
 </html>

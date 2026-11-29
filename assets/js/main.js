@@ -22,8 +22,20 @@
     let current = 0;
     let timer;
 
+    // hidden slides load their image only after the page has finished loading,
+    // so they never compete with the first (LCP) image
+    const loadSlide = (slide) => {
+      slide.querySelectorAll('img[data-src]').forEach((img) => {
+        img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+      });
+    };
+    if (document.readyState === 'complete') slides.slice(1).forEach(loadSlide);
+    else window.addEventListener('load', () => slides.slice(1).forEach(loadSlide), { once: true });
+
     const show = (index) => {
       current = (index + slides.length) % slides.length;
+      loadSlide(slides[current]);
       slides.forEach((slide, i) => {
         const active = i === current;
         slide.classList.toggle('opacity-0', !active);
