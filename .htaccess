@@ -1,0 +1,598 @@
+# =====================================================================
+# naqlafshsa.com — موقع ثابت (HTML + Tailwind + JS)
+# ملف مُولَّد: إعدادات السيرفر + كل تحويلات روابط ووردبريس القديمة
+# =====================================================================
+
+DirectoryIndex index.html
+Options -Indexes
+AddDefaultCharset UTF-8
+DirectorySlash On
+
+ErrorDocument 404 /404.html
+ErrorDocument 410 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# ---------------------------------------------------------------------
+# 1) رابط واحد رسمي: https وبدون www
+# ---------------------------------------------------------------------
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://naqlafshsa.com%{REQUEST_URI} [L,R=301,NE]
+
+# ---------------------------------------------------------------------
+# 2) روابط نظيفة: /x/index.html -> /x/  و  /x -> /x/
+# ---------------------------------------------------------------------
+RewriteCond %{THE_REQUEST} \s/+((?:[^\s?]*/)?)index\.html[\s?] [NC]
+RewriteRule ^ /%1 [L,R=301,NE]
+
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{THE_REQUEST} \s(/[^\s?]*[^/\s?])[\s?]
+RewriteRule ^ %1/ [L,R=301,NE]
+
+# ---------------------------------------------------------------------
+# 3) روابط ووردبريس المختصرة /?p=ID -> الصفحة
+# ---------------------------------------------------------------------
+RewriteCond %{QUERY_STRING} ^p=5732$
+RewriteRule ^$ /asaar-naql-alafsh-bialriyadh-2026/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5539$
+RewriteRule ^$ /best-furniture-moving-company-riyadh-all-districts/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5753$
+RewriteRule ^$ /cheap-furniture-moving-riyadh/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5742$
+RewriteRule ^$ /cheapest-moving-company-riyadh/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5215$
+RewriteRule ^$ /furniture-moving-inside-outside-riyadh/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5211$
+RewriteRule ^$ /furniture-moving-outside-riyadh/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5520$
+RewriteRule ^$ /furniture-moving-riyadh-to-all-cities-saudi-arabia/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=10$
+RewriteRule ^$ /? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5531$
+RewriteRule ^$ /riyadh-to-makkah-moving-service/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4957$
+RewriteRule ^$ /%d8%a3%d9%81%d8%b6%d9%84-30-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4947$
+RewriteRule ^$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5257$
+RewriteRule ^$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a3%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5207$
+RewriteRule ^$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5258$
+RewriteRule ^$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4705$
+RewriteRule ^$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ae%d8%b5%d9%85-65/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4763$
+RewriteRule ^$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4995$
+RewriteRule ^$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4604$
+RewriteRule ^$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4765$
+RewriteRule ^$ /%d8%a7%d8%b7%d9%84%d8%a8-%d8%a7%d9%84%d8%a7%d9%86-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4845$
+RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-30-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d9%85%d8%a4%d8%b3%d8%b3%d9%87-%d8%ae%d8%a8%d8%b1%d8%a7%d8%a1/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4782$
+RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4971$
+RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4990$
+RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4701$
+RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b60558577619-%d9%85%d8%b9-%d8%a7%d9%84%d9%81%d9%83-%d9%88%d8%a7%d9%84/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4914$
+RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4567$
+RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4707$
+RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4918$
+RewriteRule ^$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4592$
+RewriteRule ^$ /%d8%ae%d8%a8%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5256$
+RewriteRule ^$ /%d8%af%d9%86%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4723$
+RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4559$
+RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5200$
+RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4966$
+RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5260$
+RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d9%85%d8%ac%d9%85%d8%b9%d8%a9/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4716$
+RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d9%88%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4930$
+RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5725$
+RewriteRule ^$ /%d8%b1%d9%82%d9%85-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4787$
+RewriteRule ^$ /%d8%b1%d9%82%d9%85-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%a7%d8%ab%d8%a7%d8%ab-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4733$
+RewriteRule ^$ /%d8%b1%d9%82%d9%85-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4926$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5198$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a3%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4836$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4840$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%ae%d8%b5%d9%88%d9%85%d8%a7%d8%aa-%d8%aa%d8%b5%d9%84-%d8%a5%d9%84%d9%89-30/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4935$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4851$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5592$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%af%d8%a8%d8%b4-%d8%b9%d8%b1%d9%88%d8%b3%d9%87-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8%d8%ae%d8%b5%d9%85-40-%d8%a7%d8%aa%d8%b5%d9%84-%d8%a7/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5209$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5193$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4565$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8%d8%ae%d8%b5%d9%85-30/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4898$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%89-%d8%a7%d9%84%d8%b1%d8%a8%d9%88%d9%89/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4904$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%89-%d8%a7%d9%84%d9%85%d9%87%d8%af%d9%8a%d9%87-0558577619/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4901$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%89-%d8%a7%d9%84%d9%8a%d8%b1%d9%85%d9%88%d9%830558577619/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4907$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%850558577619/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4893$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b9%d8%a7%d8%b1%d8%b60558577619/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4887$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%86%d8%ae%d9%8a%d9%84/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4911$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%b1%d9%85%d9%88%d9%83/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5226$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%86%d9%82%d9%84-%d8%a7-2/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4847$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%b1%d8%ae%d9%8a%d8%b5%d8%a9-%d8%a5%d8%aa%d8%b5%d9%84-%d8%a7%d9%84%d8%a2%d9%86/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4798$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4796$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%85/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4866$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4767$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4928$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5542$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4950$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4979$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%ba%d8%b1%d9%81-%d9%86%d9%88%d9%85-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4601$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b9%d8%a7%d9%852024/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4590$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b60558577619/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4726$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d9%8a-%d8%ac%d8%af%d9%87/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4703$
+RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4920$
+RewriteRule ^$ /%d9%81%d9%83-%d9%88%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d9%88%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4977$
+RewriteRule ^$ /%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6966558577619/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4729$
+RewriteRule ^$ /%d9%86%d8%b5%d8%a7%d8%a6%d8%ad-%d9%84%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1-%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%8a/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5195$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a3%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4896$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8200%d8%b1/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4984$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4585$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8-300-%d8%b1%d9%8a%d8%a7%d9%84/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4933$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4923$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5553$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5248$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a3%d9%81%d8%b6%d9%84-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a-2/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4743$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4562$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-200-%d8%b1%d9%8a%d8%a7%d9%84/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4954$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-3/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5213$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5729$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8-150-%d8%b1%d9%8a%d8%a7%d9%84/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5486$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8%d8%a7%d9%83%d8%b3%d8%aa%d8%a7%d9%86%d9%8a/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4712$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d8%b1%d8%a7%d8%ac/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4855$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%85/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5588$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b5%d9%81%d8%a7/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4974$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%b1%d8%ae%d9%8a%d8%b5/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5596$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5758$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d9%85%d9%84%d9%82%d8%a7/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5770$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5762$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%ad%d8%b7%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5253$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5252$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4838$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4587$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5204$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d9%86/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4710$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5202$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=5255$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4959$
+RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%82%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d9%81%d8%b6%d9%84/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^p=4842$
+RewriteRule ^$ /%d9%88%d9%86%d9%8a%d8%aa-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/? [L,R=301,NE]
+RewriteCond %{QUERY_STRING} ^(p|page_id|s|cat|tag|author)=
+RewriteRule ^$ /? [L,R=301]
+
+# ---------------------------------------------------------------------
+# 4) خرائط موقع Yoast القديمة -> sitemap.xml
+# ---------------------------------------------------------------------
+RewriteRule ^(sitemap_index|wp-sitemap|post-sitemap|page-sitemap|category-sitemap|post_tag-sitemap|portfolio-sitemap|author-sitemap|portfolio_cat-sitemap)[0-9]*\.xml$ /sitemap.xml [L,R=301]
+
+# ---------------------------------------------------------------------
+# 5) صور ووردبريس القديمة -> assets/images (لو الصورة موجودة)
+# ---------------------------------------------------------------------
+RewriteCond %{DOCUMENT_ROOT}/assets/images/$1 -f
+RewriteRule ^wp-content/uploads/(.+)$ /assets/images/$1 [L,R=301]
+
+# ---------------------------------------------------------------------
+# 6) خلاصات RSS القديمة -> الصفحة نفسها
+# ---------------------------------------------------------------------
+RewriteRule ^(?:comments/)?feed/?$ / [L,R=301]
+RewriteRule ^(.+/)(?:comments/)?feed/?$ /$1 [L,R=301]
+
+# ---------------------------------------------------------------------
+# 7) صفحات ووردبريس هتتبني من جديد (تحويل مؤقت 302 للرئيسية لحد ما تتعمل)
+# ---------------------------------------------------------------------
+RewriteRule ^contact/?$ / [L,R=302,NE]
+RewriteRule ^the-company/?$ / [L,R=302,NE]
+RewriteRule ^services-2/?$ / [L,R=302,NE]
+RewriteRule ^faq/?$ / [L,R=302,NE]
+RewriteRule ^projects/?$ / [L,R=302,NE]
+
+# ---------------------------------------------------------------------
+# 8) مقالات قديمة اتغير رابطها + الأقسام + الكاتب + الوسوم -> أقرب صفحة
+# ---------------------------------------------------------------------
+RewriteRule ^category/الرياض/?$ /category/%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4/ [L,R=301,NE]
+RewriteRule ^blog/?$ /category/%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4/ [L,R=301,NE]
+RewriteRule ^author/ehsahosting/?$ / [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-الأثاث/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-نقل-عفش-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-شمال-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-غرف-نوم-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-رخيص-بالرياض/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-عفش-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-داخل-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-سريع-بالرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-جنوب-الرياض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-شرق-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-شركة-نقل-عفش-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-عفش-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-غرب-الرياض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-مع-التغليف/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-عفش-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^best-furniture-moving-company-riyadh/?$ /best-furniture-moving-company-riyadh-all-districts/ [L,R=301,NE]
+RewriteRule ^tag/افضل-شركة-نقل-عفش-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-الموعد-السريع/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/ارخص-شركة-نقل-عفش-بالرياض/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-خارج-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^نقل-عفش-بالرياض-4/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/ [L,R=301,NE]
+RewriteRule ^tag/ارخص-نقل-عفش-بالرياض/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-أثاث-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^نقل-عفش-سريع-بالرياض-0558577619/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-حي-الياسمين/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86/ [L,R=301,NE]
+RewriteRule ^tag/شركة-نقل-اثاث-بالرياض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-أثاث/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/الموعد-السريع-لنقل-العفش/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^شركات-نقل-العفش-بالرياض-2/?$ /%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/افضل-شركة-نقل-عفش/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-العفش-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-اثاث-داخل-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-بين-المدن/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-مع-التغليف-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/شركات-نقل-العفش-بالرياض/?$ /%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-نقل-عفش-الرياض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-اثاث-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-الأثاث-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-حي-العارض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b9%d8%a7%d8%b1%d8%b60558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-حي-الملقا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d9%85%d9%84%d9%82%d8%a7/ [L,R=301,NE]
+RewriteRule ^tag/أرخص-شركة-نقل-عفش-بالرياض/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-شركة-نقل-عفش/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-عفش/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-بين-المدن/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-داخل-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-داخل-وخارج-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-سريع/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-عفش/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-اثاث-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/الموعد-السريع-نقل-عفش/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-الأثاث/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-الأثاث-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^نقل-عفش-بالرياض-اتصل-الان-بخصم-30/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8%d8%ae%d8%b5%d9%85-30/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-عفش-الرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-حي-الصحافة/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-حي-النرجس/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-خارج-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-نقل-عفش-رخيصة-بالرياض/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-السعودية/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^تخزين-اثاث-ونقل-عفش-بالرياض-2/?$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-شركات-نقل-العفش-بالرياض/?$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركات-نقل-الاثاث-بالرياض/?$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^لنقل-العفش-بالرياض966558577619-2/?$ /%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6966558577619/ [L,R=301,NE]
+RewriteRule ^أفضل-شركات-نقل-العفش-بالرياض-2/?$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^نقل-عقش-بالرياض-اتصل-الان-بخصم-77/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%82%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d9%81%d8%b6%d9%84/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-شركة-نقل-أثاث-بالرياض/?$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a3%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-من-الرياض-إلى-مكة/?$ /riyadh-to-makkah-moving-service/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-بخصم-50/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^افضل-30-شركة-نقل-عفش-بالرياضمؤسسه-خبراء-2/?$ /%d8%a7%d9%81%d8%b6%d9%84-30-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d9%85%d8%a4%d8%b3%d8%b3%d9%87-%d8%ae%d8%a8%d8%b1%d8%a7%d8%a1/ [L,R=301,NE]
+RewriteRule ^tag/أسعار-نقل-العفش-بالرياض/?$ /asaar-naql-alafsh-bialriyadh-2026/ [L,R=301,NE]
+RewriteRule ^tag/دينا-لنقل-الأثاث-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-أثاث/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^شركة-نقل-عفش-الرياض-0558577619-الموعد-السريع-2/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9/ [L,R=301,NE]
+RewriteRule ^شركة-نقل-عفش-بالرياض-دينا-نقل-عفش-نقل-اث/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%86%d9%82%d9%84-%d8%a7-2/ [L,R=301,NE]
+RewriteRule ^tag/خصم-50-نقل-عفش-بالرياض/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-اثاث-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-بأسعار-مناسبة/?$ /asaar-naql-alafsh-bialriyadh-2026/ [L,R=301,NE]
+RewriteRule ^tag/خصم-50-نقل-عفش/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-غرف-نوم-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^شركة-نقل-عفش-بالرياض-حي-اليرموك0558577619/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%89-%d8%a7%d9%84%d9%8a%d8%b1%d9%85%d9%88%d9%830558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-بالرياض-مع-التغليف/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-مع-التغليف/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-شمال-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-حي-العقيق/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-اثاث/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-اثاث/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-سريع-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-عفش-الرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/ارخص-شركة-نقل-عفش/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-شركة-أثاث-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-أثاث-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-الأثاث-داخل-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-الاثاث-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-الأثاث-قبل-النقل/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-الأثاث-والشركات/?$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-إلى-جدة/?$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d9%8a-%d8%ac%d8%af%d9%87/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-إلى-مكة/?$ /riyadh-to-makkah-moving-service/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-عفش/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-إلى-جدة/?$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d9%8a-%d8%ac%d8%af%d9%87/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-إلى-مكة/?$ /riyadh-to-makkah-moving-service/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-مكة/?$ /riyadh-to-makkah-moving-service/ [L,R=301,NE]
+RewriteRule ^دنه-نقل-عفش-بالرياض-0558577619-شركة-الموعد-ال/?$ /%d8%af%d9%86%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^نقل-عفش-في-الرياض-0558577619-شركة-الموعد-السر/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/افضل-شركة-نقل-اثاث-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-نقل-عفش-سريعة-بالرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/أرخص-شركة-نقل-عفش/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^نقل-عفش-افضل-شركة-نقل-عفش-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/خصومات-شركات-نقل-الأثاث/?$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركات-نقل-عفش-بالرياض/?$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-مع-تغليف-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-العفش-مع-الفك-والتركيب-والتغليف/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/أرخص-شركة-نقل-بالرياض/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-خدمات-نقل-عفش/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-نقل-أثاث-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-أثاث-احترافي/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/خدمات-فك-وتركيب-عفش/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/خصم-نقل-عفش-بالرياض/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-آمن-وسريع/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-بأسعار-مناسبة/?$ /asaar-naql-alafsh-bialriyadh-2026/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-من-الرياض-إلى-جدة/?$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d9%8a-%d8%ac%d8%af%d9%87/ [L,R=301,NE]
+RewriteRule ^tag/اسعار-تخزين-الاثاث-بالرياض/?$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/افضل-شركة-تخزين-عفش-بالرياض/?$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تخزين-اثاث-مؤقت-بالرياض/?$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تخزين-عفش-بالرياض/?$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/مؤسسة-ناقل-العفش-السعودية/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/مستودعات-تخزين-اثاث-بالرياض/?$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-اثاث-مع-التخزين-بالرياض/?$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^نقل-عفش-داخل-الرياض-0558577619-شركة-الموعد-ال/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دنه-لنقل-العفش/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دنه-نقل-عفش-بالرياض/?$ /%d8%af%d9%86%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/مؤسسة-الموعِد-السريع-للخدمات/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-اثاث-مع-التغليف-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-فك-وتركيب/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-عفش-جنوب-الرياض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-عفش-شمال-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-حي-النخيل/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%86%d8%ae%d9%8a%d9%84/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-شركات-نقل-العفش-بالمجمعة/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d9%85%d8%ac%d9%85%d8%b9%d8%a9/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-أثاث-بالمجمعة/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d9%85%d8%ac%d9%85%d8%b9%d8%a9/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-عفش-بالمجمعة/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d9%85%d8%ac%d9%85%d8%b9%d8%a9/ [L,R=301,NE]
+RewriteRule ^tag/دينات-نقل-العفش-بالمجمعة/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d9%85%d8%ac%d9%85%d8%b9%d8%a9/ [L,R=301,NE]
+RewriteRule ^tag/شركات-نقل-الأثاث-بالمجمعة/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d9%85%d8%ac%d9%85%d8%b9%d8%a9/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-بالمجمعة/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d9%85%d8%ac%d9%85%d8%b9%d8%a9/ [L,R=301,NE]
+RewriteRule ^tag/أرخص-دينا-نقل-عفش-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-آمن-وسريع/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/افضل-دينا-نقل-عفش-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-عفش-بين-المدن/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركات-نقل-عفش-بين-مدن-المملكة/?$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-نقل-اثاث-بين-المدن/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-بين-مدن-السعودية/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-آمن-بين-المدن/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-بين-الرياض-وجدة/?$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d9%8a-%d8%ac%d8%af%d9%87/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-شركات-نقل-الأثاث-بالرياض/?$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/خدمة-نقل-أثاث-سريعة/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-شركة-نقل-دبش-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-دبش-العروسة/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/خصم-نقل-عفش-الرياض/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-الموعد-السريع-للحلول-المتميزة/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-الاثاث-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/رقم-نقل-عفش-حي-اليرموك/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%b1%d9%85%d9%88%d9%83/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-حي-اليرموك/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%b1%d9%85%d9%88%d9%83/ [L,R=301,NE]
+RewriteRule ^tag/افضل-نقل-اثاث-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-ونقل-الاثاث-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/دينا-اثاث-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/رقم-شركة-الموعد-السريع-لنقل-العفش/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركات-نقل-عفش-رخيصة-بالرياض/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-دينا-لنقل-العفش-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-نقل-عفش-غرب-الرياض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/عمال-نقل-عفش-غرب-الرياض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-غرب-الرياض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-ونقل-الأثاث/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/خدمة-نقل-عفش-سريعة/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-نقل-أثاث-مع-التغليف/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^شركة-نقل-عفش-واثاث-مع-التغليف/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/افضل-شركة-نقل-غرف-نوم-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-غرف-النوم-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-غرف-نوم-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/سيارات-نقل-غرف-نوم-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/عمال-نقل-غرف-نوم-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/فني-نقل-غرف-نوم/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-غرف-نوم-خشب-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-غرف-نوم-مودرن/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتغليف-عفش-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^شركة-نقل-عفش-بالرياض-حي-النرجس0558577619/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^خبراء-الرياض-لنقل-العفش-بالرياض966558577619/?$ /%d8%ae%d8%a8%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-تغليف-اثاث-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-بالرياض-رخيص/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%b1%d8%ae%d9%8a%d8%b5/ [L,R=301,NE]
+RewriteRule ^tag/شركات-نقل-الأثاث-بالرياض/?$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-سريع-وآمن/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^نقل-عفش-شرق-الرياض-0558577619-شركة-الموعد-الس/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d9%86/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-المطابخ/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-غرف-النوم/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-حي-العارض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b9%d8%a7%d8%b1%d8%b60558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-حي-العقيق/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-حي-الياسمين/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86/ [L,R=301,NE]
+RewriteRule ^tag/نقل-الأثاث-مع-التغليف/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^تخزين-اثاث-ونقل-عفش/?$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^شركة-نقل-عفش-الرياض-0558577619-الموعد-السريع/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-شركة-نقل-اثاث-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-اثاث-بالرياض-رخيص/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-بالرياض-بخصم-50/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/أفضل-شركة-نقل-عفش-بالشفا/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/تغليف-عفش-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/خدمة-نقل-عفش-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-عفش-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/سيارات-نقل-عفش-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/شركة-تغليف-عفش-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/شركة-نقل-عفش-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/عمال-نقل-عفش-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-عفش-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-مطابخ-بالرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-جنوب-الرياض/?$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-حي-الشفا-بالرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أثاث-داخل-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-أجهزة-كهربائية-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-شقق-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-حي-الشفا-بالرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-رخيص-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-من-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-غرف-نوم-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-فلل-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-كنب-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-مجالس-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-مطابخ-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/نقل-مكاتب-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/ونش-رفع-عفش-حي-الشفا/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-عفش-خارج-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-الموعد-السريع-لنقل-العفش/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-اثاث-بين-المدن/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-من-الرياض-الى-جدة/?$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d9%8a-%d8%ac%d8%af%d9%87/ [L,R=301,NE]
+RewriteRule ^tag/فك-وتركيب-اثاث-الرياض/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/شركة-نقل-عفش-شمال-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-شقق-شمال-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-حي-حطين/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%ad%d8%b7%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/نقل-فلل-شمال-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/الموعد-السريع-للخدمات/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-أثاث-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/شركة-تغليف-أثاث-بالرياض/?$ /projects/%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
+RewriteRule ^tag/نقل-عفش-في-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^ارخص-دينا-نقل-عفش-واثاث-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/أرخص-دينا-نقل-عفش/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/خصم-77-نقل-عفش/?$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^tag/دينا-نقل-عفش-رخيص-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^author/ / [L,R=301]
+RewriteRule ^page/[0-9]+/?$ / [L,R=301]
+RewriteRule ^tag/ /category/%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4/ [L,R=301,NE]
+
+# ---------------------------------------------------------------------
+# 9) محتوى المكيفات اتشال نهائيًا -> 410 (Gone) عشان جوجل يشيله بسرعة
+# ---------------------------------------------------------------------
+RewriteRule ^category/فك-وتركيب-مكيفات/?$ - [G,L]
+RewriteRule ^شحن-فريون-مكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^شركة-تركيب-مكيفات-كونسيلد-بالرياض/?$ - [G,L]
+RewriteRule ^افضل-شركه-تركيب-مكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^فني-تركيب-مكيفات-سبليت-بالرياض/?$ - [G,L]
+RewriteRule ^معلم-تركيب-مكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^category/صيانة-مكيفات/?$ - [G,L]
+RewriteRule ^category/concealed-air-conditioning-installation/?$ - [G,L]
+RewriteRule ^فك-و-تركيب-مكيفات-سبليت-بالرياض/?$ - [G,L]
+RewriteRule ^افضل-شركة-فك-وتركيب-مكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^tag/شركة-فك-وتركيب-مكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^tag/نقل-مكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^شركة-فك-وتركيب-مكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^افضل-مؤسسة-لفك-وتركيب-المكيفات-بالريا/?$ - [G,L]
+RewriteRule ^فني-تركيب-مكيفات-سبليت-بخصم-50-2/?$ - [G,L]
+RewriteRule ^مهام-شركة-تركيب-مكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^شركة-صيانة-مكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^فني-تركيب-مكيفات-سبليت-بخصم-50/?$ - [G,L]
+RewriteRule ^فني-تركيب-مكيفات-سبلت-بالرياض/?$ - [G,L]
+RewriteRule ^شركة-فك-وتركيب-مكيفات-بالرياض-2/?$ - [G,L]
+RewriteRule ^افضل-شركه-لفك-وتركيب-المكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^شركة-تركيب-مكيفات-بالرياض/?$ - [G,L]
+RewriteRule ^category/(فك-وتركيب-مكيفات|صيانة-مكيفات|concealed-air-conditioning-installation)(/|$) - [G,L]
+RewriteRule ^(wp-admin|wp-login\.php|xmlrpc\.php|wp-json|wp-includes)(/|$) - [G,L]
+</IfModule>
+
+# ---------------------------------------------------------------------
+# ضغط الملفات
+# ---------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json application/xml text/xml image/svg+xml
+</IfModule>
+
+# ---------------------------------------------------------------------
+# التخزين المؤقت في المتصفح
+# ---------------------------------------------------------------------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 hour"
+  ExpiresByType text/html "access plus 1 hour"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/avif "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# ---------------------------------------------------------------------
+# هيدرز أمان
+# ---------------------------------------------------------------------
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  <FilesMatch "^404\.html$">
+    Header set X-Robots-Tag "noindex"
+  </FilesMatch>
+</IfModule>

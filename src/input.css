@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+/* scan only the site pages and scripts */
+@source not "../node_modules";
+
+@theme {
+  --font-sans: "El Messiri", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #efae16;
+  --color-brand-dark: #b47f05;
+  --color-ink: #191919;
+  --color-body: #3f3f3f;
+  --color-muted: #6b6b6b;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  html,
+  body {
+    overflow-x: clip;
+  }
+  ::selection {
+    background-color: var(--color-brand);
+    color: var(--color-ink);
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .widget-title {
+    @apply relative mb-6 pb-4 text-lg font-bold text-brand;
+  }
+  .widget-title::after {
+    content: "";
+    @apply absolute bottom-0 right-0 h-0.5 w-12 bg-brand;
+  }
+
+  .footer-title {
+    @apply mb-6 text-xl font-bold text-white;
+  }
+
+  .pager-btn {
+    @apply grid size-11 place-items-center rounded-full bg-[#f4f4f4] font-bold text-ink transition hover:bg-brand;
+  }
+
+  /* article content typography */
+  .prose-content {
+    @apply text-[17px] leading-9 text-body;
+  }
+  .prose-content > * + * {
+    @apply mt-5;
+  }
+  .prose-content h2 {
+    @apply mt-12 text-2xl font-bold leading-snug text-ink md:text-3xl;
+  }
+  .prose-content h3 {
+    @apply mt-10 text-xl font-bold leading-snug text-ink md:text-2xl;
+  }
+  .prose-content h4,
+  .prose-content h5,
+  .prose-content h6 {
+    @apply mt-8 text-lg font-bold text-ink md:text-xl;
+  }
+  .prose-content a {
+    @apply font-semibold text-brand-dark underline decoration-brand/40 underline-offset-4 hover:decoration-brand;
+  }
+  .prose-content strong,
+  .prose-content b {
+    @apply font-bold text-ink;
+  }
+  .prose-content ul {
+    @apply list-disc space-y-2 pr-6 marker:text-brand;
+  }
+  .prose-content ol {
+    @apply list-decimal space-y-2 pr-6 marker:font-bold marker:text-brand-dark;
+  }
+  .prose-content li > p {
+    @apply m-0 inline;
+  }
+  .prose-content blockquote {
+    @apply rounded-xl border-r-4 border-brand bg-[#f8f6f0] px-6 py-4 text-ink;
+  }
+  .prose-content img {
+    @apply mx-auto h-auto max-w-full rounded-xl;
+  }
+  .prose-content figure {
+    @apply my-8;
+  }
+  .prose-content figcaption {
+    @apply mt-3 text-center text-sm italic text-muted;
+  }
+  .prose-content hr {
+    @apply my-10 border-black/10;
+  }
+  .prose-content table {
+    @apply w-full border-collapse text-right text-base;
+  }
+  .prose-content th,
+  .prose-content td {
+    @apply border border-black/10 px-4 py-2;
+  }
+  .prose-content th {
+    @apply bg-[#f4f4f4] font-bold text-ink;
+  }
+  .prose-content iframe {
+    @apply aspect-video h-auto w-full rounded-xl;
+  }
+}

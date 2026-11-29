@@ -1,0 +1,13 @@
+{
+  "name": "naqlafshsa",
+  "private": true,
+  "description": "موقع الموعد السريع لخدمات نقل العفش بالرياض - HTML + Tailwind CSS + JavaScript",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify",
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
