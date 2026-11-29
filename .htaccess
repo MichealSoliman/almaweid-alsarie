@@ -38,218 +38,118 @@ RewriteRule ^ %1/ [L,R=301,NE]
 # ---------------------------------------------------------------------
 # 3) روابط ووردبريس المختصرة /?p=ID -> الصفحة
 # ---------------------------------------------------------------------
-RewriteCond %{QUERY_STRING} ^p=5732$
-RewriteRule ^$ /asaar-naql-alafsh-bialriyadh-2026/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5539$
-RewriteRule ^$ /best-furniture-moving-company-riyadh-all-districts/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5753$
-RewriteRule ^$ /cheap-furniture-moving-riyadh/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5742$
-RewriteRule ^$ /cheapest-moving-company-riyadh/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5215$
-RewriteRule ^$ /furniture-moving-inside-outside-riyadh/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5211$
-RewriteRule ^$ /furniture-moving-outside-riyadh/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5520$
-RewriteRule ^$ /furniture-moving-riyadh-to-all-cities-saudi-arabia/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=10$
-RewriteRule ^$ /? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5531$
-RewriteRule ^$ /riyadh-to-makkah-moving-service/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4957$
-RewriteRule ^$ /%d8%a3%d9%81%d8%b6%d9%84-30-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4947$
-RewriteRule ^$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5257$
-RewriteRule ^$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a3%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5207$
-RewriteRule ^$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5258$
-RewriteRule ^$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4705$
-RewriteRule ^$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ae%d8%b5%d9%85-65/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4763$
-RewriteRule ^$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4995$
-RewriteRule ^$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4604$
-RewriteRule ^$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4765$
-RewriteRule ^$ /%d8%a7%d8%b7%d9%84%d8%a8-%d8%a7%d9%84%d8%a7%d9%86-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4845$
-RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-30-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d9%85%d8%a4%d8%b3%d8%b3%d9%87-%d8%ae%d8%a8%d8%b1%d8%a7%d8%a1/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4782$
-RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4971$
-RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4990$
-RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4701$
-RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b60558577619-%d9%85%d8%b9-%d8%a7%d9%84%d9%81%d9%83-%d9%88%d8%a7%d9%84/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4914$
-RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4567$
-RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4707$
-RewriteRule ^$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4918$
-RewriteRule ^$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4592$
-RewriteRule ^$ /%d8%ae%d8%a8%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5256$
-RewriteRule ^$ /%d8%af%d9%86%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4723$
-RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4559$
-RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5200$
-RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4966$
-RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5260$
-RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d9%85%d8%ac%d9%85%d8%b9%d8%a9/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4716$
-RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d9%88%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4930$
-RewriteRule ^$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5725$
-RewriteRule ^$ /%d8%b1%d9%82%d9%85-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4787$
-RewriteRule ^$ /%d8%b1%d9%82%d9%85-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%a7%d8%ab%d8%a7%d8%ab-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4733$
-RewriteRule ^$ /%d8%b1%d9%82%d9%85-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4926$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5198$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a3%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4836$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4840$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%ae%d8%b5%d9%88%d9%85%d8%a7%d8%aa-%d8%aa%d8%b5%d9%84-%d8%a5%d9%84%d9%89-30/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4935$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4851$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5592$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%af%d8%a8%d8%b4-%d8%b9%d8%b1%d9%88%d8%b3%d9%87-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8%d8%ae%d8%b5%d9%85-40-%d8%a7%d8%aa%d8%b5%d9%84-%d8%a7/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5209$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5193$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4565$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8%d8%ae%d8%b5%d9%85-30/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4898$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%89-%d8%a7%d9%84%d8%b1%d8%a8%d9%88%d9%89/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4904$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%89-%d8%a7%d9%84%d9%85%d9%87%d8%af%d9%8a%d9%87-0558577619/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4901$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%89-%d8%a7%d9%84%d9%8a%d8%b1%d9%85%d9%88%d9%830558577619/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4907$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%850558577619/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4893$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b9%d8%a7%d8%b1%d8%b60558577619/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4887$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%86%d8%ae%d9%8a%d9%84/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4911$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%b1%d9%85%d9%88%d9%83/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5226$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%86%d9%82%d9%84-%d8%a7-2/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4847$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%b1%d8%ae%d9%8a%d8%b5%d8%a9-%d8%a5%d8%aa%d8%b5%d9%84-%d8%a7%d9%84%d8%a2%d9%86/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4798$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4796$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%85/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4866$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4767$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4928$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5542$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4950$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4979$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%ba%d8%b1%d9%81-%d9%86%d9%88%d9%85-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4601$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b9%d8%a7%d9%852024/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4590$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b60558577619/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4726$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d9%8a-%d8%ac%d8%af%d9%87/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4703$
-RewriteRule ^$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4920$
-RewriteRule ^$ /%d9%81%d9%83-%d9%88%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d9%88%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4977$
-RewriteRule ^$ /%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6966558577619/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4729$
-RewriteRule ^$ /%d9%86%d8%b5%d8%a7%d8%a6%d8%ad-%d9%84%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1-%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%8a/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5195$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a3%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4896$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8200%d8%b1/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4984$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4585$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8-300-%d8%b1%d9%8a%d8%a7%d9%84/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4933$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4923$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5553$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5248$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a3%d9%81%d8%b6%d9%84-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a-2/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4743$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4562$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-200-%d8%b1%d9%8a%d8%a7%d9%84/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4954$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-3/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5213$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5729$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8-150-%d8%b1%d9%8a%d8%a7%d9%84/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5486$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8%d8%a7%d9%83%d8%b3%d8%aa%d8%a7%d9%86%d9%8a/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4712$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d8%b1%d8%a7%d8%ac/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4855$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%85/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5588$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b5%d9%81%d8%a7/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4974$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%b1%d8%ae%d9%8a%d8%b5/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5596$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5758$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d9%85%d9%84%d9%82%d8%a7/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5770$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5762$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%ad%d8%b7%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5253$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5252$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4838$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4587$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5204$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d9%86/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4710$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5202$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=5255$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4959$
-RewriteRule ^$ /%d9%86%d9%82%d9%84-%d8%b9%d9%82%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d9%81%d8%b6%d9%84/? [L,R=301,NE]
-RewriteCond %{QUERY_STRING} ^p=4842$
-RewriteRule ^$ /%d9%88%d9%86%d9%8a%d8%aa-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/? [L,R=301,NE]
+# خطوة 1: تحويل داخلي /?p=123 -> /wp-old-id/123 (بدون شرط في قاعدة التحويل الفعلي،
+# عشان % في الروابط العربي المشفرة ما تتقريش كـ %1..%9)
+RewriteCond %{QUERY_STRING} ^p=([0-9]+)$
+RewriteRule ^$ /wp-old-id/%1? [L]
+# خطوة 2: التحويل الفعلي 301 للصفحة
+RewriteRule ^wp-old-id/5732$ /asaar-naql-alafsh-bialriyadh-2026/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5539$ /best-furniture-moving-company-riyadh-all-districts/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5753$ /cheap-furniture-moving-riyadh/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5742$ /cheapest-moving-company-riyadh/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5215$ /furniture-moving-inside-outside-riyadh/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5211$ /furniture-moving-outside-riyadh/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5520$ /furniture-moving-riyadh-to-all-cities-saudi-arabia/ [L,R=301,NE]
+RewriteRule ^wp-old-id/10$ / [L,R=301,NE]
+RewriteRule ^wp-old-id/5531$ /riyadh-to-makkah-moving-service/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4957$ /%d8%a3%d9%81%d8%b6%d9%84-30-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4947$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5257$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a3%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5207$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5258$ /%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4705$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ae%d8%b5%d9%85-65/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4763$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4995$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4604$ /%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4765$ /%d8%a7%d8%b7%d9%84%d8%a8-%d8%a7%d9%84%d8%a7%d9%86-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4845$ /%d8%a7%d9%81%d8%b6%d9%84-30-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6%d9%85%d8%a4%d8%b3%d8%b3%d9%87-%d8%ae%d8%a8%d8%b1%d8%a7%d8%a1/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4782$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4971$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4990$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4701$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b60558577619-%d9%85%d8%b9-%d8%a7%d9%84%d9%81%d9%83-%d9%88%d8%a7%d9%84/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4914$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4567$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4707$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4918$ /%d8%aa%d8%ae%d8%b2%d9%8a%d9%86-%d8%a7%d8%ab%d8%a7%d8%ab-%d9%88%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4592$ /%d8%ae%d8%a8%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5256$ /%d8%af%d9%86%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4723$ /%d8%af%d9%8a%d9%86%d8%a7-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4559$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5200$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4966$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5260$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d9%85%d8%ac%d9%85%d8%b9%d8%a9/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4716$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d9%88%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4930$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5725$ /%d8%b1%d9%82%d9%85-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4787$ /%d8%b1%d9%82%d9%85-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%a7%d8%ab%d8%a7%d8%ab-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4733$ /%d8%b1%d9%82%d9%85-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4926$ /%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5198$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a3%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4836$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4840$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%ae%d8%b5%d9%88%d9%85%d8%a7%d8%aa-%d8%aa%d8%b5%d9%84-%d8%a5%d9%84%d9%89-30/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4935$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4851$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5592$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%af%d8%a8%d8%b4-%d8%b9%d8%b1%d9%88%d8%b3%d9%87-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8%d8%ae%d8%b5%d9%85-40-%d8%a7%d8%aa%d8%b5%d9%84-%d8%a7/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5209$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5193$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a%d8%b9/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4565$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8%d8%ae%d8%b5%d9%85-30/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4898$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%89-%d8%a7%d9%84%d8%b1%d8%a8%d9%88%d9%89/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4904$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%89-%d8%a7%d9%84%d9%85%d9%87%d8%af%d9%8a%d9%87-0558577619/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4901$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%89-%d8%a7%d9%84%d9%8a%d8%b1%d9%85%d9%88%d9%830558577619/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4907$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%850558577619/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4893$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b9%d8%a7%d8%b1%d8%b60558577619/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4887$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%86%d8%ae%d9%8a%d9%84/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4911$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%b1%d9%85%d9%88%d9%83/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5226$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%86%d9%82%d9%84-%d8%a7-2/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4847$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%b1%d8%ae%d9%8a%d8%b5%d8%a9-%d8%a5%d8%aa%d8%b5%d9%84-%d8%a7%d9%84%d8%a2%d9%86/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4798$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4796$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d9%85/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4866$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ac%d9%86%d9%88%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4767$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4928$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5542$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ba%d8%b1%d8%a8-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4950$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4979$ /%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%ba%d8%b1%d9%81-%d9%86%d9%88%d9%85-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4601$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d8%b1%d8%ae%d8%b5-%d8%b9%d8%a7%d9%852024/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4590$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b60558577619/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4726$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%85%d9%86-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d9%8a-%d8%ac%d8%af%d9%87/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4703$ /%d8%b4%d8%b1%d9%83%d9%87-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%88%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4920$ /%d9%81%d9%83-%d9%88%d8%aa%d8%ba%d9%84%d9%8a%d9%81-%d9%88%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4977$ /%d9%84%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6966558577619/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4729$ /%d9%86%d8%b5%d8%a7%d8%a6%d8%ad-%d9%84%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1-%d8%a3%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%8a/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5195$ /%d9%86%d9%82%d9%84-%d8%a3%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%b3%d8%b1%d9%8a/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4896$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8200%d8%b1/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4984$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4585$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8-300-%d8%b1%d9%8a%d8%a7%d9%84/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4933$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4923$ /%d9%86%d9%82%d9%84-%d8%a7%d8%ab%d8%a7%d8%ab-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5553$ /%d9%86%d9%82%d9%84-%d8%a7%d9%84%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5248$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%a3%d9%81%d8%b6%d9%84-%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a-2/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4743$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-2/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4562$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-200-%d8%b1%d9%8a%d8%a7%d9%84/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4954$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-3/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5213$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%81%d8%b6%d9%84/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5729$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8-150-%d8%b1%d9%8a%d8%a7%d9%84/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5486$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a8%d8%a7%d9%83%d8%b3%d8%aa%d8%a7%d9%86%d9%8a/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4712$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d8%b1%d8%a7%d8%ac/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4855$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d9%85/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5588$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b5%d9%81%d8%a7/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4974$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%b1%d8%ae%d9%8a%d8%b5/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5596$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d8%b4%d9%81%d8%a7-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5758$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d9%85%d9%84%d9%82%d8%a7/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5770$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%a7%d9%84%d9%8a%d8%a7%d8%b3%d9%85%d9%8a%d9%86/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5762$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ad%d9%8a-%d8%ad%d8%b7%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5253$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5252$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%af%d8%a7%d8%ae%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4838$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b3%d8%b1%d9%8a%d8%b9-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4587$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5204$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d9%86/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4710$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5202$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619-%d8%b4%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%88%d8%b9%d8%af-%d8%a7%d9%84/ [L,R=301,NE]
+RewriteRule ^wp-old-id/5255$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4959$ /%d9%86%d9%82%d9%84-%d8%b9%d9%82%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-%d8%a7%d9%84%d8%a7%d9%81%d8%b6%d9%84/ [L,R=301,NE]
+RewriteRule ^wp-old-id/4842$ /%d9%88%d9%86%d9%8a%d8%aa-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6-0558577619/ [L,R=301,NE]
+RewriteRule ^wp-old-id/ / [L,R=301]
 RewriteCond %{QUERY_STRING} ^(p|page_id|s|cat|tag|author)=
 RewriteRule ^$ /? [L,R=301]
 
@@ -261,30 +161,29 @@ RewriteRule ^(sitemap_index|wp-sitemap|post-sitemap|page-sitemap|category-sitema
 # ---------------------------------------------------------------------
 # 5) صور ووردبريس القديمة -> assets/images (لو الصورة موجودة)
 # ---------------------------------------------------------------------
+# (المسار بيتاخد من الطلب الأصلي المشفر عشان رابط التحويل يطلع صحيح)
 RewriteCond %{DOCUMENT_ROOT}/assets/images/$1 -f
-RewriteRule ^wp-content/uploads/(.+)$ /assets/images/$1 [L,R=301]
+RewriteCond %{THE_REQUEST} \s/+wp-content/uploads/([^\s?]+)
+RewriteRule ^wp-content/uploads/(.+)$ /assets/images/%1 [L,R=301,NE]
 
 # ---------------------------------------------------------------------
 # 6) خلاصات RSS القديمة -> الصفحة نفسها
 # ---------------------------------------------------------------------
 RewriteRule ^(?:comments/)?feed/?$ / [L,R=301]
-RewriteRule ^(.+/)(?:comments/)?feed/?$ /$1 [L,R=301]
+RewriteCond %{THE_REQUEST} \s(/[^\s?]*/)(?:comments/)?feed/?[\s?]
+RewriteRule (?:^|/)(?:comments/)?feed/?$ %1 [L,R=301,NE]
 
 # ---------------------------------------------------------------------
 # 7) صفحات ووردبريس هتتبني من جديد (تحويل مؤقت 302 للرئيسية لحد ما تتعمل)
 # ---------------------------------------------------------------------
-RewriteRule ^contact/?$ / [L,R=302,NE]
-RewriteRule ^the-company/?$ / [L,R=302,NE]
-RewriteRule ^services-2/?$ / [L,R=302,NE]
-RewriteRule ^faq/?$ / [L,R=302,NE]
-RewriteRule ^projects/?$ / [L,R=302,NE]
 
 # ---------------------------------------------------------------------
 # 8) مقالات قديمة اتغير رابطها + الأقسام + الكاتب + الوسوم -> أقرب صفحة
 # ---------------------------------------------------------------------
 RewriteRule ^category/الرياض/?$ /category/%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4/ [L,R=301,NE]
 RewriteRule ^blog/?$ /category/%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4/ [L,R=301,NE]
-RewriteRule ^author/ehsahosting/?$ / [L,R=301,NE]
+RewriteRule ^author/ehsahosting/?$ /the-company/ [L,R=301,NE]
+RewriteRule ^projects/?$ /services-2/ [L,R=301,NE]
 RewriteRule ^tag/فك-وتركيب-الأثاث/?$ /projects/%d9%81%d9%83-%d9%88%d8%aa%d8%b1%d9%83%d9%8a%d8%a8-%d8%a7%d9%84%d8%a3%d8%ab%d8%a7%d8%ab/ [L,R=301,NE]
 RewriteRule ^tag/أفضل-نقل-عفش-بالرياض/?$ /%d8%a7%d9%81%d8%b6%d9%84-%d8%b4%d8%b1%d9%83%d8%a9-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
 RewriteRule ^tag/نقل-عفش-شمال-الرياض/?$ /%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%b4%d9%85%d8%a7%d9%84-%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
@@ -530,7 +429,6 @@ RewriteRule ^tag/دينا-نقل-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9
 RewriteRule ^tag/دينا-نقل-عفش-رخيص-بالرياض/?$ /%d8%af%d9%8a%d9%86%d8%a7-%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4-%d8%a8%d8%a7%d9%84%d8%b1%d9%8a%d8%a7%d8%b6/ [L,R=301,NE]
 RewriteRule ^author/ / [L,R=301]
 RewriteRule ^page/[0-9]+/?$ / [L,R=301]
-RewriteRule ^tag/ /category/%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4/ [L,R=301,NE]
 
 # ---------------------------------------------------------------------
 # 9) محتوى المكيفات اتشال نهائيًا -> 410 (Gone) عشان جوجل يشيله بسرعة
@@ -559,6 +457,9 @@ RewriteRule ^افضل-شركه-لفك-وتركيب-المكيفات-بالريا
 RewriteRule ^شركة-تركيب-مكيفات-بالرياض/?$ - [G,L]
 RewriteRule ^category/(فك-وتركيب-مكيفات|صيانة-مكيفات|concealed-air-conditioning-installation)(/|$) - [G,L]
 RewriteRule ^(wp-admin|wp-login\.php|xmlrpc\.php|wp-json|wp-includes)(/|$) - [G,L]
+
+# باقي الوسوم (اللي مالهاش صفحة مخصصة) -> صفحة مقالات نقل العفش
+RewriteRule ^tag/ /category/%d9%86%d9%82%d9%84-%d8%b9%d9%81%d8%b4/ [L,R=301,NE]
 </IfModule>
 
 # ---------------------------------------------------------------------
