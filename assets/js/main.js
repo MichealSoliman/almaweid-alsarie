@@ -71,4 +71,18 @@
     topBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
     update();
   }
+  // ---- sidebar: stick to the top, or to its own bottom edge when it is taller than the window
+  const aside = document.querySelector('main aside.lg\\:sticky');
+  if (aside) {
+    const wide = window.matchMedia('(min-width: 64rem)');
+    const gap = 24;
+    const fit = () => {
+      if (!wide.matches) { aside.style.top = ''; return; }
+      const room = window.innerHeight - aside.offsetHeight - gap;
+      aside.style.top = (room >= gap ? gap : room) + 'px';
+    };
+    fit();
+    window.addEventListener('resize', fit);
+    window.addEventListener('load', fit, { once: true });
+  }
 })();
